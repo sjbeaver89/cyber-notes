@@ -8,3 +8,4 @@ Plain-English notes I keep while studying cybersecurity, so I can look back at w
 - [Python basics](python-basics.md)
 - [RADIUS and 802.1X](radius.md)
 - [Study guide](study-guide.md)
+- [Subnetting](subnetting.md)
