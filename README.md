@@ -7,3 +7,4 @@ Plain-English notes I keep while studying cybersecurity, so I can look back at w
 - [Linux commands](linux-commands.md)
 - [Python basics](python-basics.md)
 - [RADIUS and 802.1X](radius.md)
+- [Study guide](study-guide.md)
